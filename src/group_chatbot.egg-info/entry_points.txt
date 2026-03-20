@@ -1,0 +1,2 @@
+[console_scripts]
+chatbot = chatbot.cli:app
